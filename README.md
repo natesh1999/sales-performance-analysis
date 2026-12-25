@@ -5,6 +5,12 @@
 **Data:** `sales.csv`, 2,000 orders from 2025. The data is synthetic, and its patterns were built into the generator, so the findings are for practice only.
 
 
+## Dashboard
+
+![Sales dashboard](dashboard.png)
+
+Built with Python (Matplotlib) by `dashboard.py`. To rebuild it, run `py dashboard.py` (Windows) or `python dashboard.py` (Mac / Linux) after installing the requirements.
+
 ## Run it on your PC
 You need [Python 3.10 or newer](https://www.python.org/downloads/) (on Windows, tick **Add python.exe to PATH**). SQL runs in SQLite, which comes with Python.
 
@@ -31,6 +37,7 @@ python analysis.py
 - `common.py`: shared helpers
 - `generate_data.py`: recreates the data (optional)
 - `charts/`: saved charts
+- `dashboard.py`: builds `dashboard.png`
 
 ## Findings
 - Revenue INR 101.0 million, profit INR 28.1 million (27.8% margin), average order INR 50,496.
